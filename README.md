@@ -1,8 +1,8 @@
 # InteractUp — Civic Prestige Portal
 
-**Document Reference:** `IU-CP-2026`  
-**Live Deployment:** `https://recreatedwebsite.vercel.app/`
-**Prepared by:** Team Sonnet (InteractUp Nexus National Hackathon — Round 1)
+- **Document Reference:** `IU-CP-2026`  
+- **Live Deployment:** `https://recreatedwebsite.vercel.app/` 
+- **Prepared by:** Team Sonnet (InteractUp Nexus National Hackathon — Round 1)
 
 ---
 
